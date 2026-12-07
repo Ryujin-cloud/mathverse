@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b1020" />
+  <meta name="description" content="MATHVERSE — Mathematics Learning System dari SD hingga perguruan tinggi." />
+  <title>MATHVERSE — Mathematics Learning System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./assets/css/tokens.css" />
+  <link rel="stylesheet" href="./assets/css/reset.css" />
+  <link rel="stylesheet" href="./assets/css/layout.css" />
+  <link rel="stylesheet" href="./assets/css/components.css" />
+  <link rel="stylesheet" href="./assets/css/responsive.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#dashboard" aria-label="MATHVERSE beranda">
+        <span class="brand-mark">M<span>∑</span></span>
+        <span class="brand-copy"><strong>MATHVERSE</strong><small>LEARN WITHOUT LIMITS</small></span>
+      </a>
+      <div class="sidebar-label">WORKSPACE</div>
+      <nav class="main-nav" aria-label="Navigasi utama">
+        <a class="nav-link active" href="#dashboard" data-route="dashboard"><span class="nav-icon">⌂</span>Dashboard</a>
+        <a class="nav-link" href="#curriculum" data-route="curriculum"><span class="nav-icon">▤</span>Kurikulum</a>
+        <a class="nav-link" href="#learning" data-route="learning"><span class="nav-icon">▹</span>Ruang Belajar</a>
+        <a class="nav-link" href="#practice" data-route="practice"><span class="nav-icon">✎</span>Latihan Soal</a>
+        <a class="nav-link" href="#exam" data-route="exam"><span class="nav-icon">▣</span>Ujian</a>
+      </nav>
+      <div class="sidebar-label secondary-label">TOOLS</div>
+      <nav class="main-nav" aria-label="Navigasi alat">
+        <a class="nav-link" href="#tutor" data-route="tutor"><span class="nav-icon">✧</span>AI Mathematics Tutor <span class="soon-dot"></span></a>
+        <a class="nav-link" href="#progress" data-route="progress"><span class="nav-icon">◷</span>Progres Belajar</a>
+        <a class="nav-link" href="#calculator" data-route="calculator"><span class="nav-icon">▦</span>Kalkulator</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="sidebar-tip"><span class="tip-icon">✦</span><strong>Small steps, big results.</strong><p>Bangun pemahaman satu konsep setiap hari.</p></div>
+        <a class="nav-link" href="#profile" data-route="profile"><span class="nav-icon">◉</span>Profil & Pengaturan</a>
+        <div class="sidebar-version">MATHVERSE <span>v1.0.0 · FOUNDATION</span></div>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="icon-button mobile-menu" id="menu-toggle" aria-label="Buka menu">☰</button>
+        <div class="breadcrumb"><span>Workspace</span><span class="crumb-separator">/</span><strong id="page-breadcrumb">Dashboard</strong></div>
+        <div class="topbar-actions">
+          <span class="status-pill"><i></i> Foundation edition</span>
+          <button class="icon-button" id="theme-toggle" aria-label="Ganti tema" title="Ganti tema">☼</button>
+          <button class="avatar" id="profile-shortcut" aria-label="Buka profil">L</button>
+        </div>
+      </header>
+      <section class="page-container" id="app" aria-live="polite"></section>
+      <footer class="footer"><span>© 2026 MATHVERSE</span><span>Understand · Practice · Master</span></footer>
+    </main>
+  </div>
+  <div class="sidebar-overlay" id="sidebar-overlay"></div>
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>
