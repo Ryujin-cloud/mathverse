@@ -1,0 +1,242 @@
+{
+  "version": "1.0.0",
+  "schemaVersion": 1,
+  "title": "MATHVERSE Curriculum",
+  "language": "id",
+  "levels": [
+    {
+      "id": "sd",
+      "code": "SD",
+      "title": "Sekolah Dasar",
+      "gradeRange": "Kelas 1-6",
+      "description": "Membangun fondasi numerasi dan logika matematika.",
+      "subjects": [
+        {
+          "id": "matematika-sd",
+          "title": "Matematika",
+          "topics": [
+            {
+              "id": "sd-bilangan-dasar",
+              "levelId": "sd",
+              "grade": "Kelas 1-2",
+              "title": "Mengenal Bilangan",
+              "description": "Mengenal angka, nilai tempat, dan urutan bilangan.",
+              "difficulty": "beginner",
+              "prerequisites": [],
+              "learningObjectives": [
+                "Mengenal angka dan bilangan",
+                "Memahami nilai tempat",
+                "Mengurutkan bilangan"
+              ]
+            },
+            {
+              "id": "sd-operasi-hitung",
+              "levelId": "sd",
+              "grade": "Kelas 2-4",
+              "title": "Operasi Hitung Dasar",
+              "description": "Memahami penjumlahan, pengurangan, perkalian, dan pembagian.",
+              "difficulty": "beginner",
+              "prerequisites": ["sd-bilangan-dasar"],
+              "learningObjectives": [
+                "Melakukan penjumlahan dan pengurangan",
+                "Memahami perkalian dan pembagian",
+                "Menyelesaikan soal cerita sederhana"
+              ]
+            },
+            {
+              "id": "sd-pecahan",
+              "levelId": "sd",
+              "grade": "Kelas 4-6",
+              "title": "Pecahan dan Desimal",
+              "description": "Mengenal pecahan, desimal, dan hubungan keduanya.",
+              "difficulty": "intermediate",
+              "prerequisites": ["sd-operasi-hitung"],
+              "learningObjectives": [
+                "Memahami konsep pecahan",
+                "Mengubah pecahan menjadi desimal",
+                "Melakukan operasi pecahan sederhana"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "smp",
+      "code": "SMP",
+      "title": "Sekolah Menengah Pertama",
+      "gradeRange": "Kelas 7-9",
+      "description": "Mengembangkan kemampuan aljabar, geometri, dan penalaran.",
+      "subjects": [
+        {
+          "id": "matematika-smp",
+          "title": "Matematika",
+          "topics": [
+            {
+              "id": "smp-bilangan-bulat",
+              "levelId": "smp",
+              "grade": "Kelas 7",
+              "title": "Bilangan Bulat dan Rasional",
+              "description": "Memahami operasi bilangan bulat dan rasional.",
+              "difficulty": "beginner",
+              "prerequisites": ["sd-operasi-hitung", "sd-pecahan"],
+              "learningObjectives": [
+                "Memahami bilangan positif dan negatif",
+                "Melakukan operasi bilangan bulat",
+                "Menyelesaikan persoalan bilangan rasional"
+              ]
+            },
+            {
+              "id": "smp-aljabar",
+              "levelId": "smp",
+              "grade": "Kelas 7-8",
+              "title": "Aljabar Dasar",
+              "description": "Mengenal variabel, konstanta, ekspresi, dan persamaan.",
+              "difficulty": "intermediate",
+              "prerequisites": ["smp-bilangan-bulat"],
+              "learningObjectives": [
+                "Memahami variabel dan konstanta",
+                "Menyederhanakan ekspresi aljabar",
+                "Menyelesaikan persamaan linear sederhana"
+              ]
+            },
+            {
+              "id": "smp-geometri",
+              "levelId": "smp",
+              "grade": "Kelas 8-9",
+              "title": "Geometri Dasar",
+              "description": "Mempelajari bangun datar, bangun ruang, dan pengukuran.",
+              "difficulty": "intermediate",
+              "prerequisites": ["smp-bilangan-bulat"],
+              "learningObjectives": [
+                "Mengidentifikasi bentuk geometri",
+                "Menghitung luas dan keliling",
+                "Memahami volume bangun ruang"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sma",
+      "code": "SMA",
+      "title": "Sekolah Menengah Atas",
+      "gradeRange": "Kelas 10-12",
+      "description": "Mengembangkan pemahaman fungsi, aljabar, dan matematika lanjutan.",
+      "subjects": [
+        {
+          "id": "matematika-sma",
+          "title": "Matematika",
+          "topics": [
+            {
+              "id": "sma-fungsi",
+              "levelId": "sma",
+              "grade": "Kelas 10",
+              "title": "Relasi dan Fungsi",
+              "description": "Mempelajari relasi, fungsi, domain, dan range.",
+              "difficulty": "intermediate",
+              "prerequisites": ["smp-aljabar"],
+              "learningObjectives": [
+                "Memahami konsep fungsi",
+                "Menentukan domain dan range",
+                "Membaca grafik fungsi"
+              ]
+            },
+            {
+              "id": "sma-trigonometri",
+              "levelId": "sma",
+              "grade": "Kelas 10-11",
+              "title": "Trigonometri",
+              "description": "Mempelajari perbandingan dan identitas trigonometri.",
+              "difficulty": "advanced",
+              "prerequisites": ["sma-fungsi", "smp-geometri"],
+              "learningObjectives": [
+                "Memahami sinus, cosinus, dan tangen",
+                "Menggunakan sudut istimewa",
+                "Menyelesaikan persoalan trigonometri"
+              ]
+            },
+            {
+              "id": "sma-limit",
+              "levelId": "sma",
+              "grade": "Kelas 12",
+              "title": "Pengantar Limit",
+              "description": "Mengenal konsep pendekatan nilai suatu fungsi.",
+              "difficulty": "advanced",
+              "prerequisites": ["sma-fungsi"],
+              "learningObjectives": [
+                "Memahami konsep limit",
+                "Menghitung limit sederhana",
+                "Menginterpretasikan limit fungsi"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "universitas",
+      "code": "UNI",
+      "title": "Perguruan Tinggi",
+      "gradeRange": "Berdasarkan program studi",
+      "description": "Mempelajari matematika akademik dan terapan lintas disiplin.",
+      "subjects": [
+        {
+          "id": "kalkulus",
+          "title": "Kalkulus",
+          "topics": [
+            {
+              "id": "uni-limit",
+              "levelId": "universitas",
+              "grade": "Pengantar",
+              "title": "Limit Fungsi",
+              "description": "Mempelajari limit fungsi secara konseptual dan analitis.",
+              "difficulty": "advanced",
+              "prerequisites": ["sma-limit"],
+              "learningObjectives": [
+                "Memahami definisi limit",
+                "Menghitung limit aljabar",
+                "Menganalisis kekontinuan fungsi"
+              ]
+            },
+            {
+              "id": "uni-turunan",
+              "levelId": "universitas",
+              "grade": "Lanjutan",
+              "title": "Turunan Fungsi",
+              "description": "Mempelajari diferensiasi dan penerapannya.",
+              "difficulty": "advanced",
+              "prerequisites": ["uni-limit"],
+              "learningObjectives": [
+                "Memahami konsep turunan",
+                "Menghitung turunan fungsi",
+                "Menggunakan turunan dalam persoalan optimasi"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "aljabar-linear",
+          "title": "Aljabar Linear",
+          "topics": [
+            {
+              "id": "uni-matriks",
+              "levelId": "universitas",
+              "grade": "Pengantar",
+              "title": "Matriks dan Operasinya",
+              "description": "Mempelajari representasi matriks dan operasi dasar.",
+              "difficulty": "intermediate",
+              "prerequisites": ["smp-aljabar"],
+              "learningObjectives": [
+                "Memahami notasi matriks",
+                "Melakukan operasi matriks",
+                "Memahami determinan dasar"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
