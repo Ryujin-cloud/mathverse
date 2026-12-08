@@ -3,6 +3,7 @@ import { router } from './core/router.js';
 import { appState } from './core/state.js';
 import { storageService } from './services/storage.service.js';
 import { renderDashboard } from './modules/dashboard/dashboard.js';
+import { renderCurriculum } from './modules/curriculum/curriculum.js';
 
 const app = document.getElementById('app');
 const pageMeta = {
@@ -17,6 +18,16 @@ const pageMeta = {
 };
 function renderPage(route) {
   if (route === 'dashboard') { app.innerHTML = renderDashboard(); return; }
+
+  if (route === 'curriculum') {
+    renderCurriculum().then(html => {
+      app.innerHTML = html;
+    }).catch(error => {
+      console.error('Curriculum Error:', error);
+      app.innerHTML = '<section class="panel"><h2>Gagal membuka kurikulum</h2><p>Periksa data kurikulum.</p></section>';
+    });
+    return;
+  }
   const [title, description, icon] = pageMeta[route] ?? pageMeta.curriculum;
   const ready = ['curriculum','learning','practice','exam','progress','calculator','profile'].includes(route);
   app.innerHTML = `<div class="eyebrow">MATHVERSE MODULE</div><div class="placeholder-page"><div><div class="placeholder-icon">${icon}</div><h2>${title}</h2><p>${description}</p><div class="notice">Modul ini sudah terdaftar dalam arsitektur. Implementasi fungsionalnya dijadwalkan pada fase pengembangan berikutnya.</div><a class="text-link" href="#dashboard">← Kembali ke dashboard</a></div></div>`;
